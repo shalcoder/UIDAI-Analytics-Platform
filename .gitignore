@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+upgrade_notebook.py
+generate_visualizations.py
+
+# Large data files (keep data folder structure but ignore CSVs)
+*.csv
+*.parquet
+*.xlsx
+data/*.csv
+data/*.parquet
+
+# Model files
+*.pkl
+*.h5
+*.model
